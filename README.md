@@ -3,15 +3,15 @@ About holidays-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/holidays-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/vacanza/python-holidays/
+Home: https://github.com/vacanza/holidays/
 
 Package license: MIT
 
 Summary: Generate and work with holidays in Python
 
-Development: https://github.com/vacanza/python-holidays/
+Development: https://github.com/vacanza/holidays/
 
-Documentation: https://python-holidays.readthedocs.io/en/latest/
+Documentation: https://holidays.readthedocs.io/en/latest/
 
 A fast, efficient Python library for generating country, province and state
 specific sets of holidays on the fly. It aims to make determining whether a
