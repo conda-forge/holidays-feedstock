@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.109"
+  version: "0.110"
 
 package:
   name: holidays
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/holidays/holidays-${{ version }}.tar.gz
-  sha256: b1ebc71e8fdb62c7cbf043f781f19e2ea1c69c02ecff5c13dcfda4ebd1d3bb69
+  sha256: cac1b5839d2a3a64175c87112218dc1e84a4ea55bab37b2d8290bae57e9ae046
 
 build:
   number: 0
