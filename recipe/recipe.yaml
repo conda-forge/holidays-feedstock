@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.109"
+  version: "0.110"
 
 package:
   name: holidays
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/holidays/holidays-${{ version }}.tar.gz
-  sha256: b1ebc71e8fdb62c7cbf043f781f19e2ea1c69c02ecff5c13dcfda4ebd1d3bb69
+  sha256: cac1b5839d2a3a64175c87112218dc1e84a4ea55bab37b2d8290bae57e9ae046
 
 build:
   number: 0
@@ -23,7 +23,7 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - python-dateutil >=2.9.0.post0,<3
+    - python-dateutil >=4,<5
 tests:
   - python:
       imports:
@@ -41,9 +41,9 @@ about:
     A fast, efficient Python library for generating country, province and state
     specific sets of holidays on the fly. It aims to make determining whether a
     specific date is a holiday as fast and flexible as possible.
-  homepage: https://github.com/vacanza/python-holidays/
-  repository: https://github.com/vacanza/python-holidays/
-  documentation: https://python-holidays.readthedocs.io/en/latest/
+  homepage: https://github.com/vacanza/holidays/
+  repository: https://github.com/vacanza/holidays/
+  documentation: https://holidays.readthedocs.io/en/latest/
 
 extra:
   recipe-maintainers:
