@@ -23,7 +23,7 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - python-dateutil >=2.9.0.post0,<3
+    - python-dateutil >=4,<5
 tests:
   - python:
       imports:
@@ -41,9 +41,9 @@ about:
     A fast, efficient Python library for generating country, province and state
     specific sets of holidays on the fly. It aims to make determining whether a
     specific date is a holiday as fast and flexible as possible.
-  homepage: https://github.com/vacanza/python-holidays/
-  repository: https://github.com/vacanza/python-holidays/
-  documentation: https://python-holidays.readthedocs.io/en/latest/
+  homepage: https://github.com/vacanza/holidays/
+  repository: https://github.com/vacanza/holidays/
+  documentation: https://holidays.readthedocs.io/en/latest/
 
 extra:
   recipe-maintainers:
